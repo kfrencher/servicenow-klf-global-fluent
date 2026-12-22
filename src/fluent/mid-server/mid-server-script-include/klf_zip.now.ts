@@ -60,7 +60,6 @@ var KLF_Zip = (function (Packages) {
 	};
 	// @ts-ignore -- this is a global variable
 })( /**@types{any}*/ Packages);`,
-        sys_domain: 'global',
-        sys_domain_path: '/',
+        sys_domain: 'global'
     },
 })

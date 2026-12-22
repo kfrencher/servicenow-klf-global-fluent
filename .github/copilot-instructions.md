@@ -1,14 +1,19 @@
 # KLF Global Fluent application
 
+## Package management
+
+- Use pnpm for package management. Install dependencies with `pnpm install` and commit changes to `pnpm-lock.yaml`.
+- Do not use npm or create/commit a `package-lock.json`.
+
 ## Commands
 
-- `npm run build` compiles Fluent metadata into the deployable application under `dist/` and `target/`.
-- `npx now-sdk build --frozenKeys` is the CI-safe build: it fails if committed Fluent key mappings are stale.
-- `npm run deploy` installs the most recent successful build on the authenticated ServiceNow instance. Build first; deployment otherwise sends stale artifacts.
-- `npm run clean` removes SDK build output.
-- `npm run types` downloads ServiceNow dependency and Glide type definitions for the configured instance.
-- Tests are ServiceNow ATF tests, not a local npm test suite. Run one deployed test with `npx now-sdk cicd test run --test-name "<ATF test name>" --auth <alias>`; run the application suite with `npx now-sdk cicd testsuite run --test-suite-name "KLF Global" --auth <alias>`.
-- Before renaming transformed files, run `npm run rename-generated:dry`. Use `npm run rename-generated:apply` only after reviewing `rename-generated-map.json`; it renames paired files and rewrites relative `Now.include`, `import`, and `require` paths.
+- `pnpm run build` compiles Fluent metadata into the deployable application under `dist/` and `target/`.
+- `pnpm exec now-sdk build --frozenKeys` is the CI-safe build: it fails if committed Fluent key mappings are stale.
+- `pnpm run deploy` installs the most recent successful build on the authenticated ServiceNow instance. Build first; deployment otherwise sends stale artifacts.
+- `pnpm run clean` removes SDK build output.
+- `pnpm run types` downloads ServiceNow dependency and Glide type definitions for the configured instance.
+- Tests are ServiceNow ATF tests, not a local test suite. Run one deployed test with `pnpm exec now-sdk cicd test run --test-name "<ATF test name>" --auth <alias>`; run the application suite with `pnpm exec now-sdk cicd testsuite run --test-suite-name "KLF Global" --auth <alias>`.
+- Before renaming transformed files, run `pnpm run rename-generated:dry`. Use `pnpm run rename-generated:apply` only after reviewing `rename-generated-map.json`; it renames paired files and rewrites relative `Now.include`, `import`, and `require` paths.
 
 ## Architecture
 

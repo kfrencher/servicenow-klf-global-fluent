@@ -14,7 +14,6 @@ Record({
         override_menu_roles: false,
         require_confirmation: true,
         sys_domain: 'global',
-        sys_domain_path: '/',
         title: 'KLF Record Sync',
         uncancelable: false,
     },

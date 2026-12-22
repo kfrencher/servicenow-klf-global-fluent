@@ -50,4 +50,5 @@ Property({
 }`,
     isPrivate: true,
     ignoreCache: true,
+    suffix: 'global'
 })

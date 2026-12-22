@@ -9,17 +9,17 @@
     "scripts": {
         "build_and_deploy": "now-sdk build && now-sdk deploy",
         "build": "now-sdk build",
-        "concatenate:script-includes": "node tools/concatenate-script-includes.cjs",
+        "concatenate:script-includes": "node scripts/concatenate-script-includes.cjs",
         "deploy": "now-sdk install",
         "clean": "now-sdk clean",
         "auth:list": "now-sdk auth --list",
         "transform": "now-sdk transform -f false",
-        "download": "now-sdk download -f false",
-        "types": "now-sdk dependencies"
+        "types": "now-sdk dependencies",
+        "test:atf": "node scripts/run-atf-test.js"
     },
     "devDependencies": {
         "@servicenow/glide": "27.0.5",
-        "@servicenow/sdk": "^4.13.6",
+        "@servicenow/sdk": "^4.15.0",
         "@types/angular": "^1.8.4",
         "@types/chance": "^1.1.6",
         "@types/jasmine": "3.3.0",

@@ -3,9 +3,9 @@
 	"tasks": [
 		{
 			"type": "shell",
-			"command": "if defined DEPLOY_TARGET (npm run deploy -- -a \"%DEPLOY_TARGET%\") else (npm run deploy)",
+			"command": "if defined DEPLOY_TARGET (pnpm run deploy -- -a \"%DEPLOY_TARGET%\") else (pnpm run deploy)",
 			"problemMatcher": [],
-			"label": "npm: deploy",
+			"label": "pnpm: deploy",
 			"detail": "now-sdk install with an optional target",
 			"options": {
 				"env": {

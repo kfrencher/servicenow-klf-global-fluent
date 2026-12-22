@@ -6,5 +6,6 @@ Record({
     data: {
         event_name: 'klf_commandprobe.response',
         table: 'ecc_queue',
+        preserve_null_parm1: false
     },
 })
