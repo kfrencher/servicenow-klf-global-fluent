@@ -10,5 +10,6 @@ Record({
         fired_by: 'KLF_RecordImporter',
         priority: 100,
         table: 'sys_attachment',
+        preserve_null_parm1: false
     },
 })

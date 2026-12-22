@@ -412,16 +412,16 @@ It includes functions that allow you to:
 
 ## Development Scripts
 
-Run the npm scripts from the repository root. Authenticate to a ServiceNow instance before commands that access it.
+Use pnpm to install dependencies and run scripts from the repository root (`pnpm install`). Authenticate to a ServiceNow instance before commands that access it.
 
 | Script | Purpose |
 | --- | --- |
-| `npm run build` | Compile Fluent metadata into the deployable application artifacts. |
-| `npm run deploy` | Install the most recent successful build on the authenticated instance. |
-| `npm run build_and_deploy` | Build, then install the result. |
-| `npm run clean` | Remove SDK build output. |
-| `npm run types` | Download ServiceNow dependency and Glide type definitions. |
-| `npm run auth:list` | List configured ServiceNow SDK authentication profiles. |
-| `npm run transform` | Transform instance metadata into Fluent source without overwriting existing files. |
-| `npm run download` | Download instance metadata without overwriting existing files. |
-| `npm run concatenate:script-includes` | Produce `dist/x_klf_global.server.js` by concatenating non-test Script Include source files. |
+| `pnpm run build` | Compile Fluent metadata into the deployable application artifacts. |
+| `pnpm run deploy` | Install the most recent successful build on the authenticated instance. |
+| `pnpm run build_and_deploy` | Build, then install the result. |
+| `pnpm run clean` | Remove SDK build output. |
+| `pnpm run types` | Download ServiceNow dependency and Glide type definitions. |
+| `pnpm run auth:list` | List configured ServiceNow SDK authentication profiles. |
+| `pnpm run transform` | Transform instance metadata into Fluent source without overwriting existing files. |
+| `pnpm run download` | Download instance metadata without overwriting existing files. |
+| `pnpm run concatenate:script-includes` | Produce `dist/x_klf_global.server.js` by concatenating non-test Script Include source files. |
