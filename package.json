@@ -9,7 +9,7 @@
     "scripts": {
         "build_and_deploy": "now-sdk build && now-sdk deploy",
         "build": "now-sdk build",
-        "concatenate:script-includes": "node tools/concatenate-script-includes.cjs",
+        "concatenate:script-includes": "node scripts/concatenate-script-includes.cjs",
         "deploy": "now-sdk install",
         "clean": "now-sdk clean",
         "auth:list": "now-sdk auth --list",
