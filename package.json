@@ -14,7 +14,8 @@
         "clean": "now-sdk clean",
         "auth:list": "now-sdk auth --list",
         "transform": "now-sdk transform -f false",
-        "types": "now-sdk dependencies"
+        "types": "now-sdk dependencies",
+        "test:atf": "node scripts/run-atf-test.js"
     },
     "devDependencies": {
         "@servicenow/glide": "27.0.5",
